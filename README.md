@@ -4,7 +4,7 @@
 
 ![Node.js](https://img.shields.io/badge/Node.js-%3E%3D18-339933?logo=node.js&logoColor=white)
 ![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
-![License](https://img.shields.io/badge/license-MIT-blue)
+![License](https://img.shields.io/badge/license-GPL--3.0-blue)
 
 ---
 
@@ -70,4 +70,4 @@ npm run player
 
 ## License
 
-[MIT](LICENSE) © 2026 Halil Emre
+[GPL-3.0](LICENSE) © 2026 Halil Emre

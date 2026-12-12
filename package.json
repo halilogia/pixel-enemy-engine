@@ -19,7 +19,7 @@
     "nodejs"
   ],
   "author": "Halil Emre",
-  "license": "MIT",
+  "license": "GPL-3.0",
   "engines": {
     "node": ">=18"
   }
