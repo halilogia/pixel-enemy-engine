@@ -1,0 +1,26 @@
+{
+  "name": "pixel-enemy-engine",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Zero-dependency procedural pixel-art enemy & animation engine in Node.js (3D rig, normal shading, Bayer dither, IK, Verlet)",
+  "main": "src/engine.js",
+  "scripts": {
+    "render": "node src/render.js",
+    "render:all": "node src/render.js void-stalker && node src/render.js abyss-reaver && node src/render.js sandworm",
+    "player": "node src/build-player.js"
+  },
+  "keywords": [
+    "pixel-art",
+    "procedural-animation",
+    "sprite-generator",
+    "software-rasterizer",
+    "aseprite",
+    "gamedev",
+    "nodejs"
+  ],
+  "author": "Halil Emre",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

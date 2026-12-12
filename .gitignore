@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor & local agent files
+.vscode/
+.idea/
+.agents/
+
+# Temporary / scratch outputs (keep README previews, sheets, catalog, and player tracked)
+tmp/
+*.tmp
+out/*_game.png
+out/air_check.png
+out/compare_pxl_vs_engine.png

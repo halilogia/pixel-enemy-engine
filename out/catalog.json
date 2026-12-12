@@ -1,0 +1,164 @@
+{
+  "engine": "pixel-enemy-engine",
+  "version": "0.1.0",
+  "enemies": [
+    {
+      "id": "sandworm",
+      "width": 48,
+      "height": 62,
+      "pivot": [
+        24,
+        58
+      ],
+      "animations": {
+        "all": {
+          "frames": 36,
+          "fps": 12,
+          "loop": true
+        },
+        "leap8": {
+          "frames": 8,
+          "fps": 8,
+          "loop": true
+        }
+      },
+      "description": "Segmented desert sandworm monster bursting from a sand mound with circular toothed maw and 8-direction leap (kum solucanı, çöl canavarı, dişli yuvarlak ağız, kum yığını, 8 yönlü sıçrama).",
+      "tags": [
+        "sandworm",
+        "kum-solucanı",
+        "worm",
+        "solucan",
+        "desert",
+        "çöl",
+        "monster",
+        "canavar",
+        "teeth",
+        "dişli",
+        "maw",
+        "ağız",
+        "burrow",
+        "kazma",
+        "sand",
+        "kum",
+        "segmented",
+        "boğumlu",
+        "leap",
+        "8-dir"
+      ],
+      "files": {
+        "sheet": "sandworm_sheet.png",
+        "sheetJson": "sandworm_sheet.json",
+        "preview": "sandworm_preview_4x.png"
+      }
+    },
+    {
+      "id": "void-stalker",
+      "width": 64,
+      "height": 64,
+      "pivot": [
+        32,
+        56
+      ],
+      "animations": {
+        "idle": {
+          "frames": 8,
+          "fps": 10,
+          "loop": true
+        },
+        "walk": {
+          "frames": 8,
+          "fps": 12,
+          "loop": true
+        },
+        "attack": {
+          "frames": 10,
+          "fps": 14,
+          "loop": false
+        }
+      },
+      "description": "Side-scroller horned skeletal alien wizard/reaper with tattered purple cape, glowing cyan core & eyes, and crescent scythe (boynuzlu iskelet uzaylı büyücü, mor pelerin, hilal tırpan, camgöbeği çekirdek).",
+      "tags": [
+        "alien",
+        "uzaylı",
+        "crescent",
+        "hilal",
+        "wizard",
+        "büyücü",
+        "scythe",
+        "tırpan",
+        "cyan-core",
+        "horned",
+        "boynuzlu",
+        "purple-cape",
+        "mor-pelerin",
+        "void",
+        "skeleton",
+        "iskelet",
+        "reaper",
+        "side-scroller"
+      ],
+      "files": {
+        "sheet": "void-stalker_sheet.png",
+        "sheetJson": "void-stalker_sheet.json",
+        "preview": "void-stalker_preview_4x.png"
+      }
+    },
+    {
+      "id": "abyss-reaver",
+      "width": 64,
+      "height": 64,
+      "pivot": [
+        32,
+        46
+      ],
+      "animations": {
+        "idle": {
+          "frames": 8,
+          "fps": 10,
+          "loop": true
+        },
+        "walk_down": {
+          "frames": 8,
+          "fps": 12,
+          "loop": true
+        },
+        "walk_right": {
+          "frames": 8,
+          "fps": 12,
+          "loop": true
+        },
+        "attack": {
+          "frames": 10,
+          "fps": 14,
+          "loop": false
+        }
+      },
+      "description": "3/4 top-down armored dark knight with wide pauldrons, golden horns, crimson cape, glowing red eyes, and heavy magenta runeblade (3/4 üstten zırhlı kara şövalye, altın boynuz, kızıl pelerin, rün kılıcı).",
+      "tags": [
+        "knight",
+        "şövalye",
+        "armor",
+        "zırh",
+        "horned",
+        "boynuzlu",
+        "gold-horns",
+        "altın-boynuz",
+        "crimson-cape",
+        "kızıl-pelerin",
+        "runeblade",
+        "kılıç",
+        "sword",
+        "pauldrons",
+        "red-eyes",
+        "abyss",
+        "dark-knight",
+        "top-down"
+      ],
+      "files": {
+        "sheet": "abyss-reaver_sheet.png",
+        "sheetJson": "abyss-reaver_sheet.json",
+        "preview": "abyss-reaver_preview_4x.png"
+      }
+    }
+  ]
+}
