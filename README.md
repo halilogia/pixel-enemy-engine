@@ -5,6 +5,9 @@
 ![Node.js](https://img.shields.io/badge/Node.js-%3E%3D18-339933?logo=node.js&logoColor=white)
 ![Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
 ![License](https://img.shields.io/badge/license-GPL--3.0-blue)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open-72e0d1)](https://halilogia.github.io/pixel-enemy-engine/)
+
+**[Open the interactive sprite player in your browser](https://halilogia.github.io/pixel-enemy-engine/)** — no install required.
 
 ---
 

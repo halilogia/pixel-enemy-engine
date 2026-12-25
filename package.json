@@ -5,6 +5,7 @@
   "description": "Zero-dependency procedural pixel-art enemy & animation engine in Node.js (3D rig, normal shading, Bayer dither, IK, Verlet)",
   "main": "src/engine.js",
   "scripts": {
+    "test": "node --test tests/engine.test.mjs",
     "render": "node src/render.js",
     "render:all": "node src/render.js void-stalker && node src/render.js abyss-reaver && node src/render.js sandworm",
     "player": "node src/build-player.js"
